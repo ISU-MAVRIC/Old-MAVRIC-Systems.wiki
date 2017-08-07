@@ -1,7 +1,7 @@
 A listing of everything that goes in the rover (electrically speaking)
 Converted from an excel sheet with [this tool](https://donatstudios.com/CsvToMarkdownTable).
 
-| Name                   | Parent                 | Power Disapation (W) | Throughput Rating (W) | Throughput Used (W) | % Capacity | 
+| Name                   | Parent                 | Power Dissipation (W) | Throughput Rating (W) | Throughput Used (W) | % Capacity | 
 |------------------------|------------------------|----------------------|-----------------------|---------------------|------------| 
 | Batteries              |                        |                      |                       | 6120                |            | 
 | Victor SP Front Left   | Batteries              |                      | 960                   | 1020                | 106.25     | 
