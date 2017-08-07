@@ -1,0 +1,6 @@
+# Batteries
+We are currently using 2 LiFePo (Lithium Iron Phosphate) batteries, which provide ~13 volts. This battery technology is very stable (these ones have actually survived an electrical fire caused by overheated insulation after a short). We may switch to a different technology for this competition though.
+# Motors
+The chassis design calls for 6 wheels, and thus 6 motors. The current motors take in 12V and pull 85 A at stall, with 6 motors, we get 510 A. These motors can output 55 oz-in or torque, which was powerful enough that we had to implement a ramping and/or output limiting scheme to protect the rover last year.
+# Protection
+We plan to have a master kill switch, but it's hard to kill 510 A safely. We may need to setup out batteries in series, getting 24V or more and use a regulator after any kill-switches/relays to power the wheels. This will reduce the current consumption on the main power line, and hopefully isolate it a little from the inductive load of the motors. Additionally, by implementing filtering of the output, we can prevent current spikes from the motors as they spin up.
