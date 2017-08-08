@@ -1,4 +1,4 @@
-Our power budget spreadsheet is made of 3 tables:
+Our [power budget spreadsheet](https://github.com/m2i/MAVRIC-Electrical/raw/master/Electrical/PowerBudget.xlsx) is made of 3 tables:
  * [Component Data](#component-data)
  * [Analysis](#analysis)
  * [Results](#results)
