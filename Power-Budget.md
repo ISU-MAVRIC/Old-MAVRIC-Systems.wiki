@@ -14,10 +14,11 @@ The component data table defines several purchasing and electrical characteristi
  * Manufacturer: I don't know if this column is needed, but it's there in case we want it.
  * Source: Usually a web link, this should be the place where it was/can be purchased.
  * Price: The cost of the component
- * Consumption (W): The power dissipation of *this* component.
- * Output (V): The output voltage of the component when used to supply other components (battery, regulator, ESC). 0 if not used to supply other components.
+ * Peak Consumption (W): The maximum power dissipation of *this* component.
+ * Constant Consumption (W): The average power dissipation of *this* component.
+ * Output (V): The output voltage of the component when used to supply other components (battery, regulator, ESC).
  * Output (A): The limit on how much output current can be supplied by this current. For a switch, this is the current rating.
- * Battery (mAh): How much energy the battery stores, for non-battery components put 0.
+ * Battery (mAh): How much energy the battery stores, for non-battery components leave blank.
 
 To add a new component for use in the Rover, simply fill in it's data here, and it will be usable as a component.
 
