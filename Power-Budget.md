@@ -5,7 +5,7 @@ Our [power budget spreadsheet](https://github.com/m2i/MAVRIC-Electrical/raw/mast
 
 And don't forget the handy [Procedures](#procedures) section at the bottom.
 
-We define a Component to be a type of thing (like a Raspberry Pi) and an Item to be a thing (like the Master Control Board). The idea is that components may be used more than once, in the form of different items.
+We define a Component to be a type of thing (like a Raspberry Pi) and an Item to be a thing (like the Master Control Board). The idea is that components may be used more than once, in the form of different items without having to re-define the common parameters.
 
 # Component Data
 The component data table defines several purchasing and electrical characteristics:
