@@ -1,5 +1,6 @@
 Our [power budget spreadsheet](https://github.com/m2i/MAVRIC-Electrical/raw/master/Electrical/PowerBudget.xlsx) is made of 3 tables:
  * [Component Data](#component-data)
+ * [Items](#items)
  * [Analysis](#analysis)
  * [Results](#results)
 
@@ -20,7 +21,10 @@ The component data table defines several purchasing and electrical characteristi
  * Output (A): The limit on how much output current can be supplied by this current. For a switch, this is the current rating.
  * Battery (mAh): How much energy the battery stores, for non-battery components leave blank.
 
-To add a new component for use in the Rover, simply fill in it's data here, and it will be usable as a component.
+To add a new component for use in the Rover, simply fill in it's data here, and it will be usable as a component. If a component is configurable/tunable, feel free to leave some fields blank and fill them in at the [Items](#items) table.
+
+# Items
+The Items table is the configuration table for all instances of components in the system. All items are listed, component types set, and supplies assigned. Any Component Data field can be overridden here. To un-override, copy from the first row of the table.
 
 # Analysis
 The analysis table is where you define the items. Each item has an ID, a Component, and a Supply. For batteries, do not specify a supply. The Component ID is which 'model' to pull data from in the Component Data table. For components with multiple, distinct outputs, make a component for each output, and optionally, a parent component to tie it all together; then set the children to supply from the parent, or from the actual supply component.
@@ -38,5 +42,5 @@ Just add the data to the Component Data table, make sure to fill out all the pow
 
 ## Adding an item to the design
  * Does the Component already exist? If not, add the component to the Component Data table.
- * Add the item to the Analysis table, identifying its component and supply. Do not put data in the Supply Component fiend or further, it auto-populates from entered data elsewhere.
+ * Add the item to the Item table, identifying its component and supply. Any of the following fields can be changed, and the change will stick until the formula for the cell is pasted over it. An overridden value will not update when a new component is changed, so be sure to reset them after a component change.
  * Check the results table to see if any items are over their current limit and if the battery life is acceptable.
