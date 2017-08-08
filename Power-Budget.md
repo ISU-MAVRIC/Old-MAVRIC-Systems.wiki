@@ -1,0 +1,41 @@
+Our power budget spreadsheet is made of 3 tables:
+ * [Component Data](#component-data)
+ * [Analysis](#analysis)
+ * [Results](#results)
+
+And don't forget the handy [Procedures](#procedures) section at the bottom.
+
+We define a Component to be a type of thing (like a Raspberry Pi) and an Item to be a thing (like the Master Control Board). The idea is that components may be used more than once, in the form of different items.
+
+# Component Data
+The component data table defines several purchasing and electrical characteristics:
+ * ID: The unique name of the component
+ * Name: The official/long name of the component, intended for use in searching for sources for the component.
+ * Manufacturer: I don't know if this column is needed, but it's there in case we want it.
+ * Source: Usually a web link, this should be the place where it was/can be purchased.
+ * Price: The cost of the component
+ * Consumption (W): The power dissipation of *this* component.
+ * Output (V): The output voltage of the component when used to supply other components (battery, regulator, ESC). 0 if not used to supply other components.
+ * Output (A): The limit on how much output current can be supplied by this current. For a switch, this is the current rating.
+ * Battery (mAh): How much energy the battery stores, for non-battery components put 0.
+
+To add a new component for use in the Rover, simply fill in it's data here, and it will be usable as a component.
+
+# Analysis
+The analysis table is where you define the items. Each item has an ID, a Component, and a Supply. For batteries, do not specify a supply. The Component ID is which 'model' to pull data from in the Component Data table. For components with multiple, distinct outputs, make a component for each output, and optionally, a parent component to tie it all together; then set the children to supply from the parent, or from the actual supply component.
+Once you enter the ItemID, ComponentID, and Supply Item, the table should populate with the analysis. This will give you the Input and Output Current, which is used in the results table.
+
+While there is no direct way to define a voltage rail, if you define a source for that voltage and then use it as the source for everything on that power bus, the output of the supply has the bus information (Voltage, Current).
+
+# Results
+In the results table, the calculated output current is checked against the Component's rating to get the % Capacity. If the % capacity of any component is > 100, then the status changes to HOLD.
+Because everything is structured references to tables, you can move the tables around freely, and even move the columns in them to different orders without breaking anything.
+
+#Procedures
+## Adding a component for later use
+Just add the data to the Component Data table, make sure to fill out all the power/electrical fields, if it does not apply, put a 0.
+
+## Adding an item to the design
+ * Does the Component already exist? If not, add the component to the Component Data table.
+ * Add the item to the Analysis table, identifying its component and supply. Do not put data in the Supply Component fiend or further, it auto-populates from entered data elsewhere.
+ * Check the results table to see if any items are over their current limit and if the battery life is acceptable.
