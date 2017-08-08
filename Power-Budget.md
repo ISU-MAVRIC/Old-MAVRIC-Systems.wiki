@@ -31,7 +31,7 @@ While there is no direct way to define a voltage rail, if you define a source fo
 In the results table, the calculated output current is checked against the Component's rating to get the % Capacity. If the % capacity of any component is > 100, then the status changes to HOLD.
 Because everything is structured references to tables, you can move the tables around freely, and even move the columns in them to different orders without breaking anything.
 
-#Procedures
+# Procedures
 ## Adding a component for later use
 Just add the data to the Component Data table, make sure to fill out all the power/electrical fields, if it does not apply, put a 0.
 
