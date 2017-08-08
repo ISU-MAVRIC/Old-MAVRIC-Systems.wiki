@@ -29,8 +29,8 @@ Once you enter the ItemID, ComponentID, and Supply Item, the table should popula
 While there is no direct way to define a voltage rail, if you define a source for that voltage and then use it as the source for everything on that power bus, the output of the supply has the bus information (Voltage, Current).
 
 # Results
-In the results table, the calculated output current is checked against the Component's rating to get the % Capacity. If the % capacity of any component is > 100, then the status changes to HOLD.
-Because everything is structured references to tables, you can move the tables around freely, and even move the columns in them to different orders without breaking anything.
+In the results table, the calculated output current is checked against the Component's rating to get the % Capacity. If the % capacity of any component is > 100, then the status changes to `HOLD`.
+Because everything is structured references to tables, you can move the tables around freely, and even move the columns in them to different orders without breaking anything. A status of `MAYBE` means that the constant-current consumption is within range, but the peak is out of range. In some cases it is okay for a peak to exceed the constant limits, but these often have timing constraints, so that analysis is left out.
 
 # Procedures
 ## Adding a component for later use
