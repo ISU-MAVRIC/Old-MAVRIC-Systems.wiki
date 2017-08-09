@@ -20,6 +20,7 @@ The component data table defines several purchasing and electrical characteristi
  * Output (V): The output voltage of the component when used to supply other components (battery, regulator, ESC).
  * Output (A): The limit on how much output current can be supplied by this current. For a switch, this is the current rating.
  * Battery (mAh): How much energy the battery stores, for non-battery components leave blank.
+ * Efficiency: How much power is lost in throughput. 1 means that the child consumption has no effect on the parent's consumption, 0.95 means that 5% of the children's consumption is added to the parent's.
 
 To add a new component for use in the Rover, simply fill in it's data here, and it will be usable as a component. If a component is configurable/tunable, feel free to leave some fields blank and fill them in at the [Items](#items) table.
 
