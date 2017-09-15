@@ -1,0 +1,16 @@
+# Table of Contents
+ - [Definition/Bounds](#definitionbounds)
+ - [Ownership](#ownership)
+ - [Research](#research)
+   - (add items as needed)
+ - (add items as needed)
+
+# Definition/Bounds
+Motors: We plan to use brushless motors, which may require external control. Additionally, they may have unique power characteristics. The torque of our motors under different conditions and their current capacity will inform the control systems design.
+Power: The Rover will need to provide consistent power to its systems (wheels, arm, science, control). To facilitate this, we will need power supplies and regulators to supply power to the systems that use different voltages. The motor power lines will probably be electrically noisy due to the load of the motors, and this may affect power supply selection.
+
+# Ownership
+The motors & power domain is owned by Jake Raymer (@jraymer1).
+
+# Research
+[ researched information goes here, add sections/sub sections as desired ]
