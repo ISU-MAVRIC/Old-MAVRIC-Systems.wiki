@@ -1,5 +1,5 @@
 # Table of Contents
- - [Definition/Bounds](#definition-Bounds)
+ - [Definition/Bounds](#definition-bounds)
  - [Ownership](#ownership)
  - [Research](#research)
  - (add items as needed)
