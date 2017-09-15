@@ -1,5 +1,5 @@
 # Table of Contents
- - [Domain Definition](#Domain-Definition)
+ - [Definition/Bounds](#Definition-Bounds)
  - [Ownership](#Ownership)
  - [Research](#Research)
  - (add items as needed)
