@@ -1,7 +1,7 @@
 # Table of Contents
- - [Definition/Bounds](#Definition-Bounds)
- - [Ownership](#Ownership)
- - [Research](#Research)
+ - [Definition/Bounds](#definition-Bounds)
+ - [Ownership](#ownership)
+ - [Research](#research)
  - (add items as needed)
 
 # Definition/Bounds
