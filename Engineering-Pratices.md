@@ -1,0 +1,1 @@
+This page will document what engineering practices the team follows in order to ensure we run efficiently and make a good rover.
