@@ -15,4 +15,4 @@ The Circuit Design/Electrical CAD domain is owned by Morgan Foley.
    - One Option: KiCAD (free open source)
    - Matt Nelson might have good ideas
  - Create a HAT template
-   - see [this page](https://www.raspberrypi.org/blog/introducing-raspberry-pi-model-b-plus/) for dimensions @ connector specs.
+   - see [this page](https://www.raspberrypi.org/blog/introducing-raspberry-pi-model-b-plus/) for dimensions & connector specs.
