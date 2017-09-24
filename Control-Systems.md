@@ -14,4 +14,4 @@ The control systems domain is owned by Jefferson O'Brien (@jeffo10).
 
 # PID
 PID controllers are very common throughout many different industries due to the simple philosophy behind them. PID stands for Proportional Integral Derivative.
-![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/PID Block Diagram.png)
+![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/PID_Block_Diagram.png)
