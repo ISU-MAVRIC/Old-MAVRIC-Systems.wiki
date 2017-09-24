@@ -11,4 +11,6 @@ Control Systems are the methods used to achieve some desired physical result, ba
 The control systems domain is owned by Jefferson O'Brien (@jeffo10).
 
 # Research
-[ researched information goes here, add sections/sub sections as desired ]
+
+#PID
+PID controllers are very common throughout many different industries due to the simple philosophy behind them. PID stands for Proportional Integral Derivative.
