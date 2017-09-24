@@ -15,7 +15,7 @@ The control systems domain is owned by Jefferson O'Brien (@jeffo10).
 ## PID
 PID controllers are very common throughout many different industries due to the simple philosophy behind them. PID stands for Proportional Integral Derivative. Basically it just breaks the controller into these three parts and then sums the results. These controllers are usually designed in the Laplace domain using the root locus philosophy. You may be familiar with the Laplace domain if you have taken a differential equations class (where they make you solve it by changing the variable to s using tables). Another way these controllers can be designed is in the frequency domain using Bode plots but we will not be using this as it requires a deeper understanding of the theory.
 
-![PID Block Diagram](https://github.com/m2i/MAVRIC-Electrical/PIDBlockDiagram.png)
+![PID Block Diagram](https://github.com/m2i/MAVRIC-Electrical/raw/master/PIDBlockDiagram.png)
 
 ## P (Proportional)
 This part of the controller works by multiplying the Error by Kp. 
