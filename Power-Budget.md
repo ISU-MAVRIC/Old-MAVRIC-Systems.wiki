@@ -39,7 +39,7 @@ Because everything is structured references to tables, you can move the tables a
 
 # Procedures
 ## Adding a component for later use
-Just add the data to the Component Data table, make sure to fill out all the power/electrical fields, if it does not apply, put a 0.
+Just add the data to the Component Data table, make sure to fill out all the power/electrical fields, if it does not apply, leave blank.
 
 ## Adding an item to the design
  * Does the Component already exist? If not, add the component to the Component Data table.
