@@ -14,5 +14,6 @@ The Python & Raspberry Pi's domain is owned by Alex Vande Loo (@aavande).
 # Research
 This link does a good job of explaining sockets. It has example code as to how to set them up and explains how to create and interact with the socket.
 [Socket Programming](https://docs.python.org/2/howto/sockets.html)
+
 [ researched information goes here, add sections/sub sections as desired ]
 [ I recommend putting any good training/references here as links: ```[text](http://address.of/content)``` ]
