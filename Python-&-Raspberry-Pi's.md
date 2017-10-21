@@ -2,7 +2,7 @@
  - [Definition/Bounds](#definitionbounds)
  - [Ownership](#ownership)
  - [Research](#research)
-   - (add items as needed)
+   - Socket Programming
  - (add items as needed)
 
 # Definition/Bounds
@@ -12,5 +12,7 @@ This area includes useful information about programming in python, and about acc
 The Python & Raspberry Pi's domain is owned by Alex Vande Loo (@aavande).
 
 # Research
+This link does a good job of explaining sockets. It has example code as to how to set them up and explains how to create and interact with the sockets
+https://docs.python.org/2/howto/sockets.html
 [ researched information goes here, add sections/sub sections as desired ]
 [ I recommend putting any good training/references here as links: ```[text](http://address.of/content)``` ]
