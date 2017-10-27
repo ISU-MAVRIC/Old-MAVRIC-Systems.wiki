@@ -12,7 +12,8 @@ This area includes useful information about programming in python, and about acc
 The Python & Raspberry Pi's domain is owned by Alex Vande Loo (@aavande).
 
 # Research
-This link does a good job of explaining sockets. It has example code as to how to set them up and explains how to create and interact with the socket.
+This link does a good job of explaining sockets. It has example code as to how to set them up and explains how to create and interact with the socket. [Here](https://pymotw.com/2/multiprocessing/communication.html) it explains how to run multiple processes at once or how to organize parallel processes into a sequence.
+
 [Socket Programming](https://docs.python.org/2/howto/sockets.html)
 
 [ researched information goes here, add sections/sub sections as desired ]
