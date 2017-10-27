@@ -2,6 +2,7 @@
  - [Definition/Bounds](#definitionbounds)
  - [Ownership](#ownership)
  - [Research](#research)
+   - Python
    - Socket Programming
  - (add items as needed)
 
@@ -12,6 +13,9 @@ This area includes useful information about programming in python, and about acc
 The Python & Raspberry Pi's domain is owned by Alex Vande Loo (@aavande).
 
 # Research
+[Coding Bat](http://codingbat.com/python) is a website that helps to walk you through the basics of coding either python or java. It allows you to make your own code, starting easy and getting gradually more difficult as it gives you specific tasks to do. [Code Academy](https://www.codecademy.com/learn/learn-python) is another good resource for those just starting code or needing a refresher. In this one it writes fairly substantial portions of the code for you and you just need to write the specific part they are teaching you about.
+
+
 [This link](https://docs.python.org/2/howto/sockets.html) does a good job of explaining sockets. It has example code as to how to set them up and explains how to create and interact with the socket. [Here](https://pymotw.com/2/multiprocessing/communication.html) it explains how to run multiple processes at once or how to organize parallel processes into a sequence.
 
 
