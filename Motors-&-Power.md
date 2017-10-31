@@ -13,4 +13,5 @@ Power: The Rover will need to provide consistent power to its systems (wheels, a
 The motors & power domain is owned by Jake Raymer (@jraymer1).
 
 # Research
-[ researched information goes here, add sections/sub sections as desired ]
+Instead of using brushless motors we are now using brushed motors. The specific drive motors selected by the mechanical team are the AndyMark 9015 DC Motors. Below you can see the performance curve of the motor with no applied load.
+![](http://files.andymark.com/CCL-9015-motor-curve-am-0912.pdf)
