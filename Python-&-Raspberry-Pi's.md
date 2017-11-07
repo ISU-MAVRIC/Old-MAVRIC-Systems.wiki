@@ -21,6 +21,8 @@ The Python & Raspberry Pi's domain is owned by Alex Vande Loo (@aavande).
 For a simple socket that can communicate strings on a local system, the following code can be used:
 
 For the Server:
+
+
     import socket
     from threading import *
     
@@ -51,6 +53,8 @@ For the Server:
         client(clientsocket, address)
 
 For the Client:
+
+
     import socket
     import time
     s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
