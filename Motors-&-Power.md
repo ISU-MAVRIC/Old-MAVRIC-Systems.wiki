@@ -15,4 +15,4 @@ The motors & power domain is owned by Jake Raymer (@jraymer1).
 # Research
 Instead of using brushless motors we are now using brushed motors. The specific drive motors selected by the mechanical team are the AndyMark 9015 DC Motors. The performance curve for these specific motors can be found [here](http://files.andymark.com/CCL-9015-motor-curve-am-0912.pdf). While there were many websites I used to develop a basic understanding of electrical systems and how motors perform the one that was most helpful was for robotics hobbyist and called [RobotShop.com](http://www.robotshop.com/blog/en/drive-motor-sizing-tutorial-3661).
 
-Our motors at no load and maximum power draw 32.473 amps and they stall at 63.745 amps.
+The motor controllers that we are planning on using max out at 60amps while our motors stall at 63.745amps. So since we will not be running our motors at stall speed, our motor controllers will be able to handle the current our motors need.
