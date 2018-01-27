@@ -26,11 +26,9 @@ Due to available equipment, they were not tested above 1 A out.
 # Control Systems
 
 ## Talon SRX Motor Controllers
-![Talon SRX](https://raw.githubusercontent.com/m2i/MAVRIC-
-Electrical/Electrical/Images of Components/TalonSRX.jpg)
+![Talon SRX](TalonSRX.jpg)
 
-![Talon SRX Datasheet](https://www.ctr-electronics.com/
-Talon%20SRX%20User's%20Guide.pdf)
+[Talon SRX Datasheet](https://www.ctr-electronics.com/ Talon%20SRX%20User's%20Guide.pdf)
 
 | Vin    | PWM Input Rate (Period) | PWM Input Pulse |
 |--------|-------------------------|-----------------|
