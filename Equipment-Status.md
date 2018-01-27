@@ -26,8 +26,7 @@ Due to available equipment, they were not tested above 1 A out.
 # Control Systems
 
 ## Talon SRX Motor Controllers
-![Talon SRX](https://github.com/m2i/MAVRIC-
-Electrical/blob/master/Electrical/Images%20of%20Components/TalonSRX.jpg)
+![Talon SRX](https://github.com/m2i/MAVRIC-Electrical/blob/master/Electrical/Images%20of%20Components/TalonSRX.jpg)
 
 [Talon SRX Datasheet](https://www.ctr-electronics.com/Talon%20SRX%20User's%20Guide.pdf)
 
