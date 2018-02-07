@@ -59,7 +59,7 @@ Important functions from the Adafruit library:
 `pwm = PWM(address)`  
 Creates a PWM object using I2C address `address`. By default the hat uses address `0x40`.  
 
-'pwm.setFrequency(freq)'  
+`pwm.setFrequency(freq)`  
 Sets the number of full pulses generated per second. `freq` is in Hz, from 40 to 1000.  
 
 `pwm.setPWM(channel, on, off)`  
