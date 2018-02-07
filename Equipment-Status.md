@@ -47,3 +47,22 @@ yellow wire.
 
 PWM values are from the datasheet, and were verified to work 
 using a function generator to generate the PWM signal.
+
+##Raspberry Pi PWM Hat
+![RPi PWM Hat](https://github.com/m2i/MAVRIC-Electrical/blob/master/Electrical/Images%20of%20Components/Pi-PWM-hat.jpg)
+
+[Adafruit PWM Hat Guide](https://learn.adafruit.com/adafruit-16-channel-pwm-servo-hat-for-raspberry-pi?view=all)
+
+Tested according to procedures in the Adafruit product guide. Used a servo to verify that PWM pulses were being generated.
+
+Important functions from the Adafruit library:
+@pwm = PWM(address)@
+Creates a PWM object using I2C address @address@. By default the hat uses address @0x40@.
+
+@pwm.setFrequency(freq)@
+Sets the number of full pulses generated per second. @freq@ is in Hz, from 40 to 1000.
+
+@pwm.setPWM(channel, on, off)@
+Configures the PWM for channel @channel@, from 0 to 15. @on@ sets the tick (from 0 to 4095) when the signal should go high, @off@ sets the tick (from 0 to 4095) when the signal should go low again. Each full pulse consists of 4096 ticks, so different values of @on@ and @off@ effectively correspond to different % values.
+
+The hat does not connect to the Pi VCC, so an external power supply is required to drive servos and other high-current devices.
