@@ -56,7 +56,7 @@ using a function generator to generate the PWM signal.
 Tested according to procedures in the Adafruit product guide. Although the product used in this guide is different, it uses the same PWM IC as the hat we are using. Used a servo to verify that PWM pulses were being generated.
 
 Important functions from the Adafruit library:  
-'import Adafruit_PCA9685'  
+`import Adafruit_PCA9685`  
 Imports the PWM hat library  
 
 `pwm = Adafruit_PCA9685.PCA9685()`  
