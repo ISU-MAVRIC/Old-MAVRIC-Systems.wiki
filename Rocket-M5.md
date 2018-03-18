@@ -1,0 +1,2 @@
+The rocket M5 is a wireless network bridge we are using to communicate between the rover and the base station.
+The rocket M5 receives power via the Ethernet port, using pins 4 and 5 for V+ and pins 7 and 8 for Gnd. The (voltage tolerances)[http://dl.ubnt.com/wiki/UBNT-AOS_prod-specs-gen_5.pdf] are 10.5V to 25V. This means that we need a regulator from the batteries. To avoid unexpected behavior, the voltage should be set to something  just below the batteries minimum voltage.
