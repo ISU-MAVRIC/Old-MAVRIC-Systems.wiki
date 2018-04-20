@@ -22,9 +22,6 @@ We are using ROS on Raspberry Pi boards (or ROSberry Pi boards if you will). The
 We will be using ethernet between modules (Raspberry Pi's) within the rover, and most likely SPI/I2C for communication with devices on the HATs. I do not anticipate heavy usage of UART serial comms.
 
 ### External Communication
-Communications with the base station will occur between the base station and the Master control board via a radio of some sort. This may be an RFD900, or a Rocket transceiver. Communications will be packet-ized with the following general format
-
-| size | command # | data | checksum |
-|------|-----------|------|----------|
+Communications with the base station will occur between the base station and the Master control board via a radio of some sort. This may be an RFD900, or a Rocket transceiver. Communications will be packet-ized with the fields depending on the endpoint.
 
 Due to communications problems in the past, the protocol will not assume anything about responses. If a command requires a response, and none is received, another request should be sent. If a command should only happen once it must include a 'sequence number' that is not changed in repeated attempts of the same request. If the rover receives a request with a previously-seen sequence number, it is ignored. If we use a network bridge, the size and checksum fields may be omitted from the application layer (the network stack should handle data integrity, right?).
