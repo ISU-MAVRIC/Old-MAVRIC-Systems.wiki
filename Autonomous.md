@@ -5,6 +5,7 @@
 
  * [System-specific Information](#system-specific-information)
    * [GPS Navigation](#gps-navigation)
+   * [Computer Vision](#computer-vision)
 
 # Overview
 ## Structure
@@ -31,3 +32,5 @@ The rover also receives heading data from the GPS HAT **. Heading is calculated 
 
 The values `linear_error` and `angular_error` are passed to two separate PID controllers tuned to try and minimize these values. The outputs of these PID controllers are summed and published to ROS as a command string for the drivetrain subscriber node.
 
+## Computer Vision
+The URC challenge guidelines describe a computer vision portion of the autonomous. While this implementation does not support a computer vision interface, it may be added in the future.
