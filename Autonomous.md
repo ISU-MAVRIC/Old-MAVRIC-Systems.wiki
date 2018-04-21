@@ -21,8 +21,13 @@ The program flows according to this format:
 In other words, all data collection should be performed first, followed by data manipulation, etc.
 
 ## Data Formats and Assumptions
-The autonomous receives GPS data from the GPS HAT ** via the gps.py ** module. It requests a latitude-longitude pair in `signed decimal degrees` from the base station every time it arrives at its previous GPS target.
-The rover's current heading and bearing to its target are calculated in `clockwise degrees`, then converted to `counterclockwise degrees` to adhere to the right-hand-rule. Distances are expressed in `meters` whenever possible.
+The autonomous manipulates GPS coordinates as latitude-longitude pairs in `signed decimal degrees`. The rover's current heading and bearing to its target are calculated in `clockwise degrees relative to true north`, then converted to `counterclockwise degrees` to adhere to the right-hand-rule. Distances are expressed in `meters` whenever possible. Time is expressed in `seconds`.
 
 # System-specific Information
 ## GPS Navigation
+The rover receives GPS position data from the GPS HAT ** via the gps.py ** module. It also requests a latitude-longitude pair from the base station every time it arrives at its previous GPS target (i.e. every time it finishes moving to a waypoint). The autonomous takes these two GPS points and, based on the WGS-84 ellipsoid model of Earth, solves the inverse geodesic and expresses its length as the `linear_error` in meters. This process is used to ensure maximum accuracy; GPS will be the primary navigation method, so it must be as accurate as we can manage.
+
+The rover also receives heading data from the GPS HAT **. Heading is calculated internally by the HAT based on the HAT's change in GPS position, so it is only valid while the rover is moving. Based on preliminary tests, the HAT must move approximately five meters before the heading is accurate. The autonomous takes this heading and the two GPS points and, based on a spherical Earth model, uses trigonometry to determine the bearing to the target point. This angle is expressed as the`angular_error` in counterclockwise degrees.
+
+The values `linear_error` and `angular_error` are passed to two separate PID controllers tuned to try and minimize these values. The outputs of these PID controllers are summed and published to ROS as a command string for the drivetrain subscriber node.
+
