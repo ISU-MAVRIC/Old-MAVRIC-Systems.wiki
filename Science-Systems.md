@@ -15,3 +15,5 @@ We worked on integrating the different sensors from the science team and get the
 We learned a lot by working with these sensors and figuring out how the best way to get information from them was and how we want it to be outputting. 
 
 For the Enviro pHAT we used [this link](https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-enviro-phat) to find all sorts of code that we can use to get any of the information we would need and get it to nicely output to the Pi. 
+
+For the DS18B20 temp sensor we found [this link](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing?view=all) that explains the setup and code to use to get feedback from the sensor
