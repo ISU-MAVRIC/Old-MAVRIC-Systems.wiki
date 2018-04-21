@@ -7,24 +7,8 @@
 # Definition/Bounds
 The science system
 
-# Ownership
-The control systems domain is owned by Jefferson O'Brien (@jeffo10).
-
 # Research
 
-## PID
-PID controllers are very common throughout many different industries due to the simple philosophy behind them. PID stands for Proportional Integral Derivative. Basically it just breaks the controller into these three parts and then sums the results. These controllers are usually designed in the Laplace domain using the root locus philosophy. You may be familiar with the Laplace domain if you have taken a differential equations class (where they make you solve it by changing the variable to s using tables). Another way these controllers can be designed is in the frequency domain using Bode plots but we will not be using this as it requires a deeper understanding of the theory.
-
-![PID Block Diagram](https://github.com/m2i/MAVRIC-Electrical/raw/master/Control%20Systems/PIDBlockDiagram.png)
-
-## P (Proportional)
-This part of the controller works by multiplying the Error by Kp. 
-
-## I (Integral)
-This part of the controller works by integrating the Error and then multiplying it by Ki.
-
-## D (Derivative)
-This part of the controller works by multiplying the derivative of the Error by Kd. 
-
-## Results
-Note that Kp, Ki, and Kd are just regular numbers. Integrating and taking the derivative of the Error may sound complicated but really they are just basic math. The integral is just summing the Error over time and the derivative is just the rate of change of the error. By changing these three numbers you can drastically change how your system responds. Also you don't always want or need all three components. PI controllers (Kd=0) are the most commonly used.
+## Science Instruments
+We worked on integrating the different sensors from the science team and get them so they will output information to the Pis. We got analog feedback from the enviroPhat that allowed us to get the voltage that was flowing through it at the time. We also found libraries and set up a code so that when we do get access to the temperature sensor we would quickly and efficiently be able to incorporate it into the system.
+We learned a lot by working with these sensors and figuring out how the best way to get information from them was and how we want it to be outputting. 
