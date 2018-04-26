@@ -16,4 +16,4 @@ We learned a lot by working with these sensors and figuring out the best way to 
 
 For the Enviro pHAT we used [this link](https://learn.pimoroni.com/tutorial/sandyj/getting-started-with-enviro-phat) to find all sorts of code that we can use to get any of the information we would need and get it to nicely output to the Pi. 
 
-For the DS18B20 temp sensor we found [this link](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing?view=all) that explains the setup and code to use to get feedback from the sensor
+For the DS18B20 temp sensor we found [this link](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing?view=all) that explains the setup and code to use to get feedback from the sensor. This code was implemented and we were able to get a stable and sensible output from the temperature sensor which was printed with a python script allowing to easy access for integrating this sensor in the future with ROS throughout the rest of the rover. An image of the running script and output can be found at the following link: https://photos.app.goo.gl/dUdCR5XWt5jXEblL2
