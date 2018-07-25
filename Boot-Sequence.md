@@ -10,7 +10,8 @@ After=systemd-modules-load.service
 
 [Service]
 Type=simple
-Enivroment=MAVRIC_BOARD=<Master|Drive|Arm|Science>
+Enivronment=MAVRIC_BOARD=<Master|Drive|Arm|Science>
+Environment=ROS_MASTER_URI=http://162.168.1.11:11311
 ExecStart=/home/pi/catkin_ws/src/mavric/src/startup.bash
 
 [Install]
