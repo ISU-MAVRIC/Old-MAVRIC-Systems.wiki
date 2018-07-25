@@ -1,5 +1,7 @@
+# How-to
+
 The boot sequence for MAVRIC uses systemd to run the startup scripts.
-The systemd configuration is stored in a file called `mavric-[board].service` the full path: `/etc/systemd/system/mavric-[board].service`
+The systemd configuration is stored in a file called `mavric-<board>.service` the full path: `/etc/systemd/system/mavric-<board>.service`
 
 The contents of the file:
 
@@ -20,6 +22,13 @@ WantedBy=multi-user.target
 ```
 
 To reload any changes to these files: `sudo systemctl daemon-reload`
-To run the script manually: `sudo systemctl start mavric-[board].service`
+To run the script manually: `sudo systemctl start mavric-<board>.service`. If you are adding a new service to the board use `sudo systemctl enable mavric-<board>.service` to enable the service to run at startup.
 
 The startup script is in the repository, but the actual service description has to be outside of it. Other than the things in the template above, try to put everything in the roslaunch files, or in the startup.bash script.
+
+# Explanation
+The board that we use uses systemd as the systemctl module, so our startup scripts have to fit within that. Systemd allows a user to create services for anything that needs to be loaded at startup. It is not strictly necessary to use roslaunch, but it is more maintainable. Roslaunch is a tool that lets you lay out the structure of your application/submodules giving clarity to how things are connecting. It allows for simple remapping of topics, which lets us use things like a generic PID controller without creating our own modules specifically for it. Additionally, there is a hierarchical nature to the launch files, you can specify groups of nodes to go into a namespace, which isolates them from other nodes/topics with the same names. This means that we could have a launch file that spins up nodes that tell us lots of status information (system temperature, CPU load, whatever else) and then deploy that launch file (using the `<include>` tag) in a new namespace for each board. Diagnostics can then decide which one to look at at runtime. The savings here is that we only have to design the nodes/launch file once for the whole unit, then just reapply it in different namespaces.
+
+Roslaunch can also access ROS utilities such as rostopic by invoking them as a node:
+bash: `rostopic pub /SystemCooling/DesiredTemperature std_msgs/Float64 45 -1`
+roslaunch: `<node name="..." pkg="rostopic" type="rostopic" args="pub /SystemCooling/DesiredTemperature std_msgs/Float64 45 -1"`
