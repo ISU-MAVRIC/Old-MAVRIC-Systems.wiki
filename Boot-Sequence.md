@@ -12,6 +12,7 @@ After=systemd-modules-load.service
 Type=simple
 Enivronment=MAVRIC_BOARD=<Master|Drive|Arm|Science>
 Environment=ROS_MASTER_URI=http://162.168.1.11:11311
+Environment=ROS_IP=192.168.1.<11|12|13|14>
 ExecStart=/home/pi/catkin_ws/src/mavric/src/startup.bash
 
 [Install]
@@ -21,4 +22,4 @@ WantedBy=multi-user.target
 To reload any changes to these files: `sudo systemctl daemon-reload`
 To run the script manually: `sudo systemctl start mavric-[board].service`
 
-It is important to use roslaunch rather than launcching all the nodes directly. I don't know why, but ROS will not work right if you don't. The startup script is in the repository, but the actual service script has to be outside of it.
+The startup script is in the repository, but the actual service description has to be outside of it. Other than the things in the template above, try to put everything in the roslaunch files, or in the startup.bash script.
