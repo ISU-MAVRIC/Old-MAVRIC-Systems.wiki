@@ -17,18 +17,6 @@ ExecStart=[A script that sources ~/catkin_ws/devel/setup.bash and then calls ros
 WantedBy=multi-user.target
 ```
 
-The `/usr/bin/RunMaster` script:
-
-```
-#!/bin/bash
-
-source /home/pi/catkin_ws/devel/setup.bash
-export ROS_MASTER_URI=http://192.168.1.11:11311/
-roscore&
-sleep 5
-rosrun mavric Drive_Train_P.py&
-```
-
 To reload any changes to these files: `sudo systemctl daemon-reload`
 To run the script manually: `sudo systemctl start mavric-[board].service`
 
