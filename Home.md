@@ -9,9 +9,9 @@
 ## Electrical
 ![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/ElectricalArchitecture.png)
 
-The electrical architecture defines the power distribution, connectors, and modules of the rover. We do not yet have a working power budget, but it is coming. We intend to have a kill switch that cuts power to the various actuators of the rover. Previously, we had a logic-power kill switch, which often causes the arm to 'seizure' when the control lines were left floating.
+The electrical architecture defines the power distribution, connectors, and modules of the rover. We do not yet have a working power budget, but it is coming. We have a kill switch that cuts power to the logic boards, disabling the rover. Previously, we had the same type of kill switch, which often caused the arm to 'seizure' when the control lines were left floating. We are now using motor controllers that are not susceptible to this problem.
 
-The control system is designed as modules, so that they can be later upgraded individually. The Master board handles communications with the base station, and is a central point for rover-general operations. The Arm board is responsible for all arm control; it receives data from the Master board and manipulates the actuator control signals to affect the command. The Drive board is responsible for wheel control, including any wheel pivoting, turn restrictions, or traction control.
+The control system is designed as modules, so that they can be later upgraded individually. The Master board handles communications with the base station, and is a central point for rover-general operations. The Arm board is responsible for all arm control; it receives data from the Master board and manipulates the actuator control signals to affect the command. The Drive board is responsible for wheel control, including any wheel pivoting, turn restrictions, or traction control. The science board is responsible for soil collection and analysis.
 
 ## ROS
 ![Firmware Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Firmware/ROS_Architecture.png)
