@@ -15,7 +15,7 @@ Type=simple
 Enivronment=MAVRIC_BOARD=<Master|Drive|Arm|Science>
 Environment=ROS_MASTER_URI=http://162.168.1.11:11311
 Environment=ROS_IP=192.168.1.<11|12|13|14>
-ExecStart=/home/pi/catkin_ws/src/mavric/src/startup.bash
+ExecStart=/home/pi/catkin_ws/src/mavric/launch/startup.bash
 
 [Install]
 WantedBy=multi-user.target
