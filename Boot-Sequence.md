@@ -32,3 +32,5 @@ The Ubuntu distro that we use uses systemd as the systemctl module, so our start
 Roslaunch can also access ROS utilities such as rostopic by invoking them as a node:
 bash: `rostopic pub /SystemCooling/DesiredTemperature std_msgs/Float64 45 -1`
 roslaunch: `<node name="..." pkg="rostopic" type="rostopic" args="pub /SystemCooling/DesiredTemperature std_msgs/Float64 45 -1"`
+
+Finally, roslaunch will also restart nodes that crash. This is important for things like a server that can have errors caused by external circumstances (if the user sends bad data). While it is possible to catch all posible errors and recover, it is also easy to miss something. this behavior can be specified by putting the `respawn="false"` attribute in a `<node>` tag.
