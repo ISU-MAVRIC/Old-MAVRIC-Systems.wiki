@@ -6,3 +6,4 @@
  - https://github.com/intel-ros/realsense/releases
  - https://github.com/IntelRealSense/librealsense/releases/tag/v2.17.0
  - https://github.com/intel-ros/realsense
+ - RPi INSTALL: https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md
