@@ -2,9 +2,12 @@ We have a safety light pole thing with 3 colored lights and a buzzer. It's Chine
 
 *Note: The shared line is positive, ground is separate for each item.*
 
-| Wire Color | Function |
-|------------|----------|
-|            |          |
-|            |          |
-|            |          |
-|            |          |
+| Wire Color |   Function   |
+|------------|--------------|
+|   Brown    |   Shared +   |
+|    Red     |  Red Light - |
+|   Yellow   |Yellow Light -|
+|   Green    | Green Light -|
+|   Orange   |Orange Light -|
+
+The buzzer is a high-pitched noise.
