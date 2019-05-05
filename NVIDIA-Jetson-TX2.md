@@ -3,6 +3,8 @@
 # Useful Links
  - [Changing processor configurations](https://www.jetsonhacks.com/2017/03/25/nvpmodel-nvidia-jetson-tx2-development-kit/)
  - [TX2 System Specs/Diagram](https://devblogs.nvidia.com/jetson-tx2-delivers-twice-intelligence-edge/)
+ - [System Backup/Restore](https://elinux.org/Jetson/TX2_Cloning)
+   - Requires Ubuntu with NVIDIA SDKmanager and relevant tools installed + ~40 GB of free space (32 for raw image, 7-8 for compressed image).
 
 # Notes about HATs
 ## GPS HAT (UART)
