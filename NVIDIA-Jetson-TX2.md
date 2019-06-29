@@ -5,6 +5,7 @@
  - [TX2 System Specs/Diagram](https://devblogs.nvidia.com/jetson-tx2-delivers-twice-intelligence-edge/)
  - [System Backup/Restore](https://elinux.org/Jetson/TX2_Cloning)
    - Requires Ubuntu with NVIDIA SDKmanager and relevant tools installed + ~40 GB of free space (32 for raw image, 7-8 for compressed image).
+ - [Internal Power Monitor](https://devtalk.nvidia.com/default/topic/1000830/jetson-tx2-ina226-power-monitor-with-i2c-interface-/)
 
 # Notes about HATs
 ## GPS HAT (UART)
