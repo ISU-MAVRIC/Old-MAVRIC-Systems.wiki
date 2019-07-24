@@ -6,6 +6,7 @@
  - [System Backup/Restore](https://elinux.org/Jetson/TX2_Cloning)
    - Requires Ubuntu with NVIDIA SDKmanager and relevant tools installed + ~40 GB of free space (32 for raw image, 7-8 for compressed image).
  - [Internal Power Monitor](https://devtalk.nvidia.com/default/topic/1000830/jetson-tx2-ina226-power-monitor-with-i2c-interface-/)
+ - [Disabling Wireless (to allow anyone to be left disconnected)](https://devtalk.nvidia.com/default/topic/1028351/how-to-disable-wifi-and-bluetooth-radios-in-tx2-module-/?offset=6)
 
 # Notes about HATs
 ## GPS HAT (UART)
