@@ -30,7 +30,7 @@ The Jetson kernel assigns the can0 and can1 interface names to its native CAN in
 The Jetson TX2 stores its `udev` rules in the `/etc/udev/rules.d` directory. MAVRIC's custom udev rules are located in the file `99-mavric-devices.rules`; the 99 means they will run last and override any prior rules. `99-mavric-devices.rules` contains 4 rules, which will be explained below.
 
 ### i2c removal
-Any kernel I2C drivers starting with `i2c-` will be removed from the list of devices. This is necessary for the I2C bus to work, though it has been forgotten why (forgotten).
+Any kernel I2C drivers starting with `i2c-` will be removed from the list of devices. This is necessary for the I2C bus to work, though it has been forgotten why.
 
 ### Remap native CAN interfaces
 As mentioned above, the Jetson kernel assigns the can0 and can1 interface names to its native CAN interfaces. MAVRIC needs to use a CANable USB-to-CAN adapter on can0 because the Phoenix Tuner software made by Cross the Road Electronics is only compatible with can0. This is the software used to test Talon SRXs and update their firmware, so maintaining compatibility is critical. Instead of dropping native CAN, `udev` rules are added to map `can1->can2` and `can0->can1`. This mapping is made based on the kernel's original name for the interface, which is why a can0 interface can be added afterward.
