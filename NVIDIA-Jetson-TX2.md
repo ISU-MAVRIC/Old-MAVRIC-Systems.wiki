@@ -13,3 +13,18 @@
 # Notes about HATs
 ## GPS HAT (UART)
 The Serial port on the HAT `/dev/ttyS0` is the kernel serial console. This makes it inaccessible for user applications (GPS). It's permissions are `rwx-w----` meaning we can write to it, but not read (the kernel intercepts all data for the console function). As such, we will have to use GPS through the port on `J17` (`/dev/ttyTHS2`). This header does not provide power, so 3.3-5V will need to be supplied from another pin. We may want to use a protoboard with the UART lines running to `J17` as an extra cable.
+
+# Linux modifications and startup scripts
+## Automatic startup with rc.local
+Most rover functions would not automatically launch at boot by themselves. Fortunately, Linux provides an easy way to automatically run scripts as the boot sequence finishes. The file `/etc/rc.local` is left empty for user scripts to be added, and will be run by Linux right before the boot sequence ends. The scripts that have been added to `rc.local` are as follows:
+
+### catkin_ws/src/mavric/launch/startup.bash
+This bash script reads an environment variable (which we have exported manually) to decide what type of computing board is booting. It is able to select between Arm RPi, Drive RPi, Master RPi, and Jetson boards. Once it decides on a board, it runs that board's ROS launch script to automatically start the appropriate set of ROS nodes.
+
+### TODO CAN bringup
+This bash script automatically configures the can0 interface to control Talon SRX motor controllers over CAN.
+
+## Renaming devices with udev rules
+The Jetson kernel assigns the can0 and can1 interface names to its native CAN interfaces. Unfortunately, these native interfaces do not have enough bandwidth to control all the Talon SRXs necessary for the rover to function. Instead of disabling native CAN in the Jetson kernel, `udev` rules are used to remap the native CAN interfaces and free up can0 for a high-bandwidth CANable USB-to-CAN adapter.
+
+The Jetson TX2 stores its `udev` rules in the `/etc/udev/rules.d` directory. MAVRIC's custom udev rules are located in the file `99-mavric-devices.rules`; the 99 means they will run last and override any prior rules.
