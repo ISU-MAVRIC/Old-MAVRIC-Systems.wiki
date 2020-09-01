@@ -1,0 +1,11 @@
+# What is this page?
+In the process of developing MAVRIC, previous students have picked up bits of knowledge that don't really fit anywhere on this wiki. Instead of leaving them to be forgotten and rediscovered by future students, they should be collected and listed on this page.
+
+## James Talbert (2016? - 2019)
+
+## Brady Anderson (2018 - 2020)
+Network interfaces are listed at `/sys/class/net` instead of `/dev`.
+You can use `udevadm info /path/to/dev/or/interface` to list `udev` properties of a device or interface. For example, the `KERNEL=can0` attribute is used to remap the native can0 interface to can1.
+MAVRIC has `udev` rules at `/etc/udev/rules.d/99-mavric-devices.rules`.
+MAVRIC also has startup scripts listed in `/etc/rc.local`.
+The environment variable `$MAVRIC_BOARD` is exported on the various Raspberry Pi boards of Phoenix. This environment variable sets which role (Arm, Drive, or Master) the Raspberry Pi board will perform.
