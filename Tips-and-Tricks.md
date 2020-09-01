@@ -19,3 +19,9 @@ MAVRIC has `udev` rules at `/etc/udev/rules.d/99-mavric-devices.rules`.
 MAVRIC also has startup scripts listed in `/etc/rc.local`.
 
 For reasons unknown, the native `can1` driver (remapped to `can2`) does not seem to work. You should not need to use it anyway.
+
+Sometimes the Phoenix Tuner program doesn't connect to the Jetson properly. If CAN devices don't seem to be showing up in the tuner, do the following:
+ - Click "Run Temporary Diagnostic Server" and input the Jetson's login credentials. The install will fail.
+ - Click "Install Phoenix Diagnostics". The install will probably succeed. If it doesn't, click "Uninstall Phoenix Diagnostics" and do this step again.
+ - If the install succeeded but the server isn't running, use the "Force Stop" and "Force Start" buttons to bring the server down and up again.
+
