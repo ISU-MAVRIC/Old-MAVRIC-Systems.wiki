@@ -13,3 +13,5 @@ MAVRIC has `udev` rules at `/etc/udev/rules.d/99-mavric-devices.rules`.
 MAVRIC also has startup scripts listed in `/etc/rc.local`.
 
 The environment variable `$MAVRIC_BOARD` is exported on the various Raspberry Pi boards of Phoenix. This environment variable sets which role (Arm, Drive, or Master) the Raspberry Pi board will perform.
+
+For reasons unknown, the native `can1` driver (remapped to `can2`) does not seem to work. You should not need to use it anyway.
