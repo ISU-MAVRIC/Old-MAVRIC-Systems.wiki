@@ -12,6 +12,8 @@ Network interfaces such as `can0`, `eth0`, are listed at `/sys/class/net` instea
 
 You can use `udevadm info /path/to/dev/or/interface` to list `udev` properties of a device or interface. For example, the `KERNEL=can0` attribute is used to remap the native can0 interface to can1.
 
+After editing `udev` rules, you will need to restart the Jetson or run the command `sudo udevadm control --reload-rules && sudo systemctl restart systemd-udevd && sudo udevadm trigger`. Restarting the Jetson is more reliable, so do that if you can.
+
 MAVRIC has `udev` rules at `/etc/udev/rules.d/99-mavric-devices.rules`.
 
 MAVRIC also has startup scripts listed in `/etc/rc.local`.
