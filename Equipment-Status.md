@@ -1,5 +1,5 @@
 # Equipment Status
-Tracks the status of tested equipment.
+Tracks the status of tested equipment. Most of the information on this page relates to the Phoenix rover.
 
 # Power Systems
 
@@ -50,6 +50,8 @@ using a function generator to generate the PWM signal.
 [Adafruit PWM Hat Guide](https://learn.adafruit.com/adafruit-16-channel-servo-driver-with-raspberry-pi?view=all)
 
 Tested according to procedures in the Adafruit product guide. Although the product used in this guide is different, it uses the same PWM IC as the hat we are using. Used a servo to verify that PWM pulses were being generated. The internal oscillator is not immensely accurate, so generating a specific pulse width requires calibration.
+
+Notably, the PCA9685 is unable to generate frequencies greater than **1.6kHz**! This is sufficient for servo or Talon SRX control, but is nearly insufficient for controlling cooling fans (which require 15-25kHz update rate). More research into a better PWM generation chip would be beneficial.
 
 Important functions from the Adafruit library:  
 `import Adafruit_PCA9685`  
