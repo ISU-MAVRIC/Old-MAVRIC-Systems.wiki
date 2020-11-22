@@ -7,7 +7,7 @@
 
 # System Architecture
 ## Electrical
-![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/Wiring\ Diagram.png)
+![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/WiringDiagram.png)
 
 The electrical architecture defines the power distribution, connectors, and modules of the rover. We do not yet have a working power budget, but it is coming. We have a kill switch that cuts power to the logic boards, disabling the rover. Previously, we had the same type of kill switch, which often caused the arm to 'seizure' when the control lines were left floating. We are now using motor controllers that are not susceptible to this problem.
 
