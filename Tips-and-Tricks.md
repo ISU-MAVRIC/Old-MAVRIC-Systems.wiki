@@ -21,7 +21,8 @@ MAVRIC also has startup scripts listed in `/etc/rc.local`.
 For reasons unknown, the native `can1` driver (remapped to `can2`) does not seem to work. You should not need to use it anyway.
 
 Sometimes the Phoenix Tuner program doesn't connect to the Jetson properly. If CAN devices don't seem to be showing up in the tuner, do the following:
- - Click "Run Temporary Diagnostic Server" and input the Jetson's login credentials. The install will fail.
+ - Click "Run Temporary Diagnostic Server" and input the Jetson's login credentials. The install will fail. This step is important because it gets you logged in to the Jetson so the next step can succeed.
  - Click "Install Phoenix Diagnostics". The install will probably succeed. If it doesn't, click "Uninstall Phoenix Diagnostics" and do this step again.
  - If the install succeeded but the server isn't running, use the "Force Stop" and "Force Start" buttons to bring the server down and up again.
 
+The Phoenix Tuner program ships with some stock firmware files for various FRC devices, including the Talon SRX. These firmware files are installed on Windows computers at `C:\Users\Public\Public Documents\FRC\`
