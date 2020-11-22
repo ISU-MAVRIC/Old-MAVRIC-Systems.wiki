@@ -6,12 +6,24 @@
 
 
 # System Architecture
-## Electrical
+
+## Overview - General
+The electrical architecture defines the power distribution, connectors, and modules of the rover. We do not yet have a working power budget, but it is in development. MAVRIC rovers are powered by two separate batteries: the Drive battery and the Systems battery. The Drive battery, which powers motors and other high-current devices, is a [12000mAh 6S LiPo battery](https://www.amazon.com/Tattu-Smart-Battery-12000mAh-Integrated/dp/B01LL29BGE/). The Systems battery, which powers the main computers and other supporting devices, is a 4000mAh(?) 6S LiPo battery. The Drive battery has a power switch that can be used to disable power to the motors when driving is not desired. The Systems battery has an emergency stop that can be hit to quickly disconnect power from the main computer and cease rover operation. If the main computer is disabled while motors are still powered, the motor controllers will fail-safe and prevent motion until the computer systems are brought back online.
+
+## Phoenix
+
+# Electrical
+![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/ElectricalArchitecture.png)
+
+# Control Structure
+The control system is designed as modules, so that they can be later upgraded individually. The Master board handles communications with the base station, and is a central point for rover-general operations. The Arm board is responsible for all arm control; it receives data from the Master board and manipulates the actuator control signals to affect the command. The Drive board is responsible for wheel control, including any wheel pivoting, turn restrictions, or traction control. The science board is responsible for soil collection and analysis.
+
+## Scarab
+# Electrical
 ![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/WiringDiagram.png)
 
-The electrical architecture defines the power distribution, connectors, and modules of the rover. We do not yet have a working power budget, but it is coming. We have a kill switch that cuts power to the logic boards, disabling the rover. Previously, we had the same type of kill switch, which often caused the arm to 'seizure' when the control lines were left floating. We are now using motor controllers that are not susceptible to this problem.
+# Control Structure
 
-The control system is designed as modules, so that they can be later upgraded individually. The Master board handles communications with the base station, and is a central point for rover-general operations. The Arm board is responsible for all arm control; it receives data from the Master board and manipulates the actuator control signals to affect the command. The Drive board is responsible for wheel control, including any wheel pivoting, turn restrictions, or traction control. The science board is responsible for soil collection and analysis.
 
 ## ROS
 ![Firmware Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Firmware/ROS_Architecture.png)
