@@ -1,6 +1,10 @@
+# Introduction
+Welcome to the MAVRIC Systems team wiki! This wiki is intended to be a resource for Systems team members to reference when making technical modifications to a MAVRIC rover. As MAVRIC has developed multiple rovers to date and will hopefully develop many more in future years, the information on this wiki may not always be up to date. It is recommended to double-check information on this wiki with a more experienced Systems team member or a technical advisor to ensure that the most up-to-date knowledge will be used.
+
 # Table of Contents
  * [System Architecture](#system-architecture)
-   * [Electrical](#electrical)
+   * [Phoenix Architecture](#phoenix)
+   * [Scarab Architecture](#scarab)
    * [ROS](#ros)
    * [Communication Systems](#communication-systems)
 
