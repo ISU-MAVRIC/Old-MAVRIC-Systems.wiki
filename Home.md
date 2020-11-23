@@ -18,14 +18,14 @@ Below are details about the rover-specific architecture and electrical structure
 
 ## Phoenix
 
-### Electrical
+### Electrical Diagram
 ![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/ElectricalArchitecture.png)
 
 ### Control Structure
 The control system of Phoenix is designed as modules, so that they can be later upgraded individually. The Master board handles communications with the base station, and is a central point for rover-general operations. The Arm board is responsible for all arm control; it receives data from the Master board and manipulates the actuator control signals to affect the command. The Drive board is responsible for wheel control, including any wheel pivoting, turn restrictions, or traction control. The science board is responsible for soil collection and analysis.
 
 ## Scarab
-### Electrical
+### Electrical Diagram
 ![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/WiringDiagram.png)
 
 ### Control Structure
@@ -33,7 +33,11 @@ The control system of Scarab has been consolidated onto a single nVidia Jetson T
 
 ## ROS
 ![Firmware Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Firmware/ROS_Architecture.png)
-We are using ROS on Raspberry Pi boards (or ROSberry Pi boards if you will). The architecture is broken up by the boards from the [electrical design section](#electrical), and then by the nodes that will run within them. Generally, each subsystem will have an interface module that will open a server for access by the base station. These nodes will parse the commands and publish them as topic messages. This opens up debugging options in that all internal communication can be captured and simulated. The communication between boards will be handled by a local network. In the lab we can use an Ethernet cable (set your NIC to use 192.168.1.100 or so) to connecct to the rover, or the Rocket M antennas.
+ROS allows us to compartmentalize our software into small, self-contained nodes that each serve a specific function. These nodes communicate with each other using "topics" to pass data back and forth, creating a network of interacting software.
+
+ROS allows seamless communication between separate devices (such as the multiple Raspberry Pi's of Phoenix) and between different languages (most of Scarab's software is written in Python, but some motor control nodes are written in C++). Some hardware components even have native ROS integration (such as the Intel RealSense stereo camera). Overall, ROS is a powerful software structure that makes it easy to add new software and hardware components to the rover's programming.
+
+The architecture is broken up by the boards from the [electrical design section](#phoenix), and then by the nodes that will run within them. Generally, each subsystem will have an interface module that will open a server for access by the base station. These nodes will parse the commands and publish them as topic messages. This opens up debugging options in that all internal communication can be captured and simulated. The communication between boards will be handled by a local network. In the lab we can use an Ethernet cable (set your NIC to use 192.168.1.100 or so) to connect to the rover, or the Rocket M antennas.
 
 ## Communication Systems
 ### Internal Communication
