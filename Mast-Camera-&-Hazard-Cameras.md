@@ -38,7 +38,7 @@ The above stream addresses should be sufficient to view the camera from iSpy, bu
 `gst-launch-1.0 rtspsrc location=rtsp://admin:admin@192.168.1.168:8554/out.h264 latency=50 ! application/x-rtp, media=video ! decodebin ! videoconvert ! xvimagesink`
 
 
-**gstreamer - View Pipeline Output
+**gstreamer - View Pipeline Output**
 
 `gst-launch-1.0 v4l2src device=/dev/video1 ! xvimagesink`
 
