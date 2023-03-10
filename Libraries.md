@@ -2,7 +2,7 @@
 
 A library for controlling SparkMax Electronic Speed Controllers using python and a CAN Bus.
 
-## IMPORTANT NOTE
+## Important setup
 *Motor controllers must have ramping enabled if running at more than 50% power, otherwise the motor will try to instantly go to the power level and will stutter.*
 
 ## Dependancies
@@ -12,7 +12,7 @@ A library for controlling SparkMax Electronic Speed Controllers using python and
 
 
 
-# Example Control and Encoder Feedback Code
+## Example Control and Encoder Feedback Code
 
 ```python
 from SparkCAN import SparkBus
