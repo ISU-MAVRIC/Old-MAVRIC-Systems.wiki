@@ -1,5 +1,5 @@
 # Batteries
-High-current devices such as the motors are supplied by a single [12000mAh 6S LiPo battery](https://www.amazon.com/Tattu-Smart-Battery-12000mAh-Integrated/dp/B01LL29BGE). The particular battery we are using has special self balancing and storage mode features, making it safer than a standard LiPo, but it is still hazardous and should be kept in a fire cabinet.
+High-current devices such as the motors are supplied by two 6500mah 4s LiPo Batteries. These particular batteries are hazardous and should be kept in a fire cabinet.
 
 # Phoenix
 ## Motors
