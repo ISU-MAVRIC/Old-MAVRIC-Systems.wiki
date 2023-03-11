@@ -34,7 +34,7 @@ This state is entered when autonomous is enabled, we have the next waypoint to n
 This state is entered when autonomous is enabled and our `linear_error` is less than our `linear_error_threshold`. The rover then indicates that it has reached the waypoint through the onboard LEDs. This waypoint is then removed from the list of next waypoints. The next state can either be Idle State, DriveTowardsWaypoint State, or SteerTowardsWaypoint state depending on if autonomous is still enabled and if we have a next waypoint. 
 
 
-## GPS Navigation
+## GPS & IMU
 The rover receives GPS position data from a Adafruit BNO055 GPS board via the ** GPS_Streamer.py ** module. This publisher sends data to our GPS topics at a rate of 10Hz. The autonomous takes is current position and the coordinates of the next waypoint and, based on the WGS-84 ellipsoid model of Earth, solves the inverse geodesic and expresses its length as the `linear_error` in meters. This process is used to ensure accuracy; GPS will be the primary navigation method, so it must be as accurate as we can manage.
 
 We also calculate the desired heading from the inverse geodesic. Since our GPS heading is only accurate when we are moving across large distances, we also have an IMU for accurately measuring our current heading. Then, with our current heading and our desired heading, we calculate our `angular error`.  
