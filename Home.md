@@ -4,7 +4,7 @@ Welcome to the MAVRIC Systems team wiki! This wiki is intended to be a resource 
 # System Architecture
 
 ## Overview - General
-The electrical architecture defines the power distribution, connectors, and modules of the rover. We do not yet have a working power budget, but it is in development. MAVRIC rovers are powered by two separate batteries: the Drive battery and the Systems battery. The Drive battery, which powers motors and other high-current devices, is a 6500mah 4s LiPo Battery. The Systems battery, which powers the main computers and other supporting devices, is a 4000mAh 6S LiPo battery. The Drive battery has a power switch that can be used to disable power to the motors when driving is not desired. The Systems battery has an emergency stop that can be hit to quickly disconnect power from the main computer and cease rover operation. If the main computer is disabled while motors are still powered, the motor controllers will wait for a heartbeat before operating.
+The electrical architecture defines the power distribution, connectors, and modules of the rover. MAVRIC rovers are powered by two separate batteries: the Drive battery and the Systems battery. The Drive battery, which powers motors and other high-current devices, is a 6500mah 4s LiPo Battery. The Systems battery, which powers the main computers and other supporting devices, is a 4000mAh 6S LiPo battery. The Drive battery has a power switch that can be used to disable power to the motors when driving is not desired. The Systems battery has an emergency stop that can be hit to quickly disconnect power from the main computer and cease rover operation. If the main computer is disabled while motors are still powered, the motor controllers will wait for a heartbeat before operating.
 
 Below are details about the rover-specific architecture and electrical structures.
 
@@ -18,11 +18,11 @@ The control system of Phoenix is designed as modules, so that they can be later 
 
 ## Scarab
 
-### Electrical Diagram
+### Electrical Diagram - OLD (Remove this OLD tag when updated)
 ![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/WiringDiagram.png)
 
 ### Control Structure
-The control system of Scarab has been consolidated onto a single nVidia Jetson TX2 board. The control systems on Phoenix have not suffered from reliability issues, so the system has been simplified on Scarab. This also allows the use of a more advanced main computer - the Jetson has an AI-capable GPU designed for machine vision and machine learning applications.
+The control system of Scarab has been consolidated onto a single nVidia Jetson TX2 board. The control systems on Phoenix have not suffered from reliability issues, so the system has been simplified on Scarab. This also allows the use of a more advanced main computer - the Jetson has an AI-capable GPU designed for machine vision and machine learning applications as well as a more powerful CPU.
 
 ## ROS
 ![Firmware Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Firmware/ROS_Architecture.png)
