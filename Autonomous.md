@@ -19,16 +19,16 @@ Our Autonomous system works in three main parts: The state machine, arUco tag de
 The autonomous manipulates GPS coordinates as latitude-longitude pairs in `signed decimal degrees`. The rover's current heading and bearing to its target are calculated in `degrees relative to true north`. Distances are expressed in `meters` whenever possible. Time is expressed in `seconds`. Global configuration values are stored in `auto_globals.py`.
 
 # System-specific Information
-##State Machine
+## State Machine
 Our state machine handles deciding the rover's next actions based on the data from our sensors. The state updates at a rate of 2Hz.
 
-###Idle State
+### Idle State
 When autonomous navigation is disabled, when we have no next waypoint, or invalid data from the IMU or GPS is received, the rover will stay in the Idle State. This state doesn't do anything except wait for these conditions to be true to begin autonomous navigation.
 
-###DriveTowardsWaypoint State
+### DriveTowardsWaypoint State
 This state is entered when autonomous is enabled, we have the next waypoint to navigate to, and our `angular_error` is less than `angular_error_threshold` in `auto_globals.py`. This state will send commands to our drive train to move the rover towards the waypoint, updating `linear_error` as we get closer. This state also corrective steers, meaning that if the `angular_error` is less than `angular_error_threshold`, the rover will adjust its path to reach the waypoint. 
 
-###SteerTowardsWaypoint State
+### SteerTowardsWaypoint State
 This state is entered when autonomous is enabled, we have the next waypoint to navigate to, and our `angular_error` is greater than our `angular_error_threshold`. In this case, we will attempt to point steer the rover to face the desired waypoint and then enter into the DriveTowardsWaypoint state. 
 
 ###ReachedWaypoint State
