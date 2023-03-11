@@ -11,7 +11,8 @@ The autonomous manipulates GPS coordinates as latitude-longitude pairs in `signe
 ## State Machine
 Our state machine handles deciding the rover's next actions based on the data from our sensors. The state updates at a rate of 2Hz.
 
-### Structure
+### Structure - OLD
+Update, remove old tag
 ![autonomous_flowchart](https://github.com/m2i/MAVRIC-Electrical/blob/master/Control%20Systems/autonomous_flowchart.png)
 
 
