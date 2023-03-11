@@ -1,5 +1,5 @@
 
-#Pheonix
+# Pheonix
 ## How-to
 
 The boot sequence for MAVRIC uses systemd to run the startup scripts.
