@@ -25,7 +25,7 @@ The control system of Phoenix is designed as modules, so that they can be later 
 The control system of Scarab has been consolidated onto a single nVidia Jetson TX2 board. The control systems on Phoenix have not suffered from reliability issues, so the system has been simplified on Scarab. This also allows the use of a more advanced main computer - the Jetson has an AI-capable GPU designed for machine vision and machine learning applications as well as a more powerful CPU.
 
 ## ROS
-![Firmware Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Firmware/ROS_Architecture.png)
+
 ROS allows us to compartmentalize our software into small, self-contained nodes that each serve a specific function. These nodes communicate with each other using "topics" to pass data back and forth, creating a network of interacting software.
 
 ROS allows seamless communication between separate devices (such as the multiple Raspberry Pi's of Phoenix) and between different languages (most of Scarab's software is written in Python, but some motor control nodes are written in C++). Some hardware components even have native ROS integration (such as the Intel RealSense stereo camera). Overall, ROS is a powerful software structure that makes it easy to add new software and hardware components to the rover's programming.
