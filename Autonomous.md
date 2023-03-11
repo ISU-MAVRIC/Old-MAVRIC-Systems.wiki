@@ -33,8 +33,8 @@ We also calculate the desired heading from the inverse geodesic. Since our GPS h
 
 The values `linear_error` and `angular_error` are used by the autonomous state machine to determine which state we should enter next. 
 
-# Computer Vision
+## Computer Vision
 The URC challenge guidelines describe a computer vision portion of the autonomous. We use OpenCV2's built in arUco tag detection software to find arUco tags in our main dome camera's vision. We then calculate the heading towards this tag by mapping its position in the camera's FOV to degrees. Detected tags are stored in a list in `auto_globals.py`
 
-# LED Indicator
+## LED Indicator
 
