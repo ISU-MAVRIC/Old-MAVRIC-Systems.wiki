@@ -1,4 +1,4 @@
-#Rocket M5 Radio
+# Rocket M5 Radio
 ## Overview
 MAVRIC uses the Ubiquiti Rocket M5 radio and supported antennas for our rovers. A Rocket M5 5GHz radio is used at the base station and on each rover to establish a 5GHz wireless LAN link. The base station uses a 16-20dBi sector antenna which is pointed at the rover, while the rovers use a 13dBi omni antenna to facilitate communication no matter what direction the rover is facing.
 
