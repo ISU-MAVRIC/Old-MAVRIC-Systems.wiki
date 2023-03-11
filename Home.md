@@ -18,7 +18,8 @@ The control system of Phoenix is designed as modules, so that they can be later 
 
 ## Scarab
 
-### Electrical Diagram - OLD (Remove this OLD tag when updated)
+### Electrical Diagram - OLD 
+(Remove this OLD tag when updated)
 ![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/WiringDiagram.png)
 
 ### Control Structure
