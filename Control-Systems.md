@@ -1,9 +1,3 @@
-# Table of Contents
- - [Definition/Bounds](#definitionbounds)
- - [Ownership](#ownership)
- - [Research](#research)
- - (add items as needed)
-
 # Definition
 Control Systems are the methods used to achieve some desired physical result, based on logical input. I.e. Control systems get from something like 'go forward at a speed of x' to the actual control signals that go to the motor controllers. This includes any safety/protection systems - such as to prevent the motors from shorting out from too much acceleration, as well as making the system human controllable (avoiding sudden jerks and such).
 
