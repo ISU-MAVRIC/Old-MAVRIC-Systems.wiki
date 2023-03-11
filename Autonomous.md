@@ -11,26 +11,37 @@
 ## Structure
 ![autonomous_flowchart](https://github.com/m2i/MAVRIC-Electrical/blob/master/Control%20Systems/autonomous_flowchart.png)
 
-The autonomous mode operates as a ROS publisher node, with a code structure modeled after the above flowchart. It receives data from external sensors and the base station, performs some calculations, then outputs command strings to control the rover's subsystems. As of now, it is designed to drive the rover to a series of GPS coordinates provided by the base station.
+Our Autonomous system works in three main parts: The state machine, arUco tag detection, and pathing. It receives data from external GPS, IMU, and Camera sensor ROS publisher nodes. The base station handles enabling/disabling the autonomous system as well as GPS waypoint input.
 
-The program flows according to this format:
- * Receive data from sensors, base station
- * Perform calculations based on data
- * Pass calculations to PID controllers
- * Publish PID controller outputs to ROS
 
-In other words, all data collection should be performed first, followed by data manipulation, etc.
-
-## Data Formats and Assumptions
-The autonomous manipulates GPS coordinates as latitude-longitude pairs in `signed decimal degrees`. The rover's current heading and bearing to its target are calculated in `clockwise degrees relative to true north`, then converted to `counterclockwise degrees` to adhere to the right-hand-rule. Distances are expressed in `meters` whenever possible. Time is expressed in `seconds`.
+## Data
+The autonomous manipulates GPS coordinates as latitude-longitude pairs in `signed decimal degrees`. The rover's current heading and bearing to its target are calculated in `degrees relative to true north`. Distances are expressed in `meters` whenever possible. Time is expressed in `seconds`. Global configuration values are stored in `auto_globals.py`.
 
 # System-specific Information
+##State Machine
+Our state machine handles deciding the rover's next actions based on the data from our sensors. The state updates at a rate of 2Hz.
+
+#Idle State
+When autonomous navigation is disabled, when we have no next waypoint, or invalid data from the IMU or GPS is received, the rover will stay in the Idle State. This state doesn't do anything except wait for these conditions to be true to begin autonomous navigation.
+
+##DriveTowardsWaypoint State
+This state is entered when autonomous is enabled, we have the next waypoint to navigate to, and our `angular_error` is less than `angular_error_threshold` in `auto_globals.py`. This state will send commands to our drive train to move the rover towards the waypoint, updating `linear_error` as we get closer. This state also corrective steers, meaning that if the `angular_error` is less than `angular_error_threshold`, the rover will adjust its path to reach the waypoint. 
+
+##SteerTowardsWaypoint State
+This state is entered when autonomous is enabled, we have the next waypoint to navigate to, and our `angular_error` is greater than our `angular_error_threshold`. In this case, we will attempt to point steer the rover to face the desired waypoint and then enter into the DriveTowardsWaypoint state. 
+
+##ReachedWaypoint State
+This state is entered when autonomous is enabled and our `linear_error` is less than our `linear_error_threshold`. The rover then indicates that it has reached the waypoint through the onboard LEDs. This waypoint is then removed from the list of next waypoints. The next state can either be Idle State, DriveTowardsWaypoint State, or SteerTowardsWaypoint state depending on if autonomous is still enabled and if we have a next waypoint. 
+
+
 ## GPS Navigation
-The rover receives GPS position data from the GPS HAT ** via the gps.py ** module. It also requests a latitude-longitude pair from the base station every time it arrives at its previous GPS target (i.e. every time it finishes moving to a waypoint). The autonomous takes these two GPS points and, based on the WGS-84 ellipsoid model of Earth, solves the inverse geodesic and expresses its length as the `linear_error` in meters. This process is used to ensure maximum accuracy; GPS will be the primary navigation method, so it must be as accurate as we can manage.
+The rover receives GPS position data from a Adafruit BNO055 GPS board via the ** GPS_Streamer.py ** module. This publisher sends data to our GPS topics at a rate of 10Hz. The autonomous takes is current position and the coordinates of the next waypoint and, based on the WGS-84 ellipsoid model of Earth, solves the inverse geodesic and expresses its length as the `linear_error` in meters. This process is used to ensure accuracy; GPS will be the primary navigation method, so it must be as accurate as we can manage.
 
-The rover also receives heading data from the GPS HAT **. Heading is calculated internally by the HAT based on the HAT's change in GPS position, so it is only valid while the rover is moving. Based on preliminary tests, the HAT must move approximately five meters before the heading is accurate. The autonomous takes this heading and the two GPS points and, based on a spherical Earth model, uses trigonometry to determine the bearing to the target point. This angle is expressed as the`angular_error` in counterclockwise degrees.
+We also calculate the desired heading from the inverse geodesic. Since our GPS heading is only accurate when we are moving across large distances, we also have an IMU for accurately measuring our current heading. Then, with our current heading and our desired heading, we calculate our `angular error`.  
 
-The values `linear_error` and `angular_error` are passed to two separate PID controllers tuned to try and minimize these values. The outputs of these PID controllers are summed and published to ROS as a command string for the drivetrain subscriber node.
+The values `linear_error` and `angular_error` are used by the autonomous state machine to determine which state we should enter next. 
 
 ## Computer Vision
-The URC challenge guidelines describe a computer vision portion of the autonomous. While this implementation does not support a computer vision interface, it may be added in the future.
+The URC challenge guidelines describe a computer vision portion of the autonomous. We use OpenCV2's built in arUco tag detection software to find arUco tags in our main dome camera's vision. We then calculate the heading towards this tag by mapping its position in the camera's FOV to degrees. Detected tags are stored in a list in `auto_globals.py`
+
+
