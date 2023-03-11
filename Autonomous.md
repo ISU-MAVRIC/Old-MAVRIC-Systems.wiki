@@ -3,7 +3,7 @@
 ## Overview
 Our Autonomous system works in three main parts: The state machine, arUco tag detection, and pathing. It receives data from external GPS, IMU, and Camera sensor ROS publisher nodes. The base station handles enabling/disabling the autonomous system as well as GPS waypoint input.
 
-### Data
+## Data
 The autonomous manipulates GPS coordinates as latitude-longitude pairs in `signed decimal degrees`. The rover's current heading and bearing to its target are calculated in `degrees relative to true north`. Distances are expressed in `meters` whenever possible. Time is expressed in `seconds`. Global configuration values are stored in `auto_globals.py`.
 
 ## System-specific Information
