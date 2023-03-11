@@ -1,17 +1,19 @@
 # Scarab
+
 ## Overview
-### Structure
-![autonomous_flowchart](https://github.com/m2i/MAVRIC-Electrical/blob/master/Control%20Systems/autonomous_flowchart.png)
-
 Our Autonomous system works in three main parts: The state machine, arUco tag detection, and pathing. It receives data from external GPS, IMU, and Camera sensor ROS publisher nodes. The base station handles enabling/disabling the autonomous system as well as GPS waypoint input.
-
 
 ### Data
 The autonomous manipulates GPS coordinates as latitude-longitude pairs in `signed decimal degrees`. The rover's current heading and bearing to its target are calculated in `degrees relative to true north`. Distances are expressed in `meters` whenever possible. Time is expressed in `seconds`. Global configuration values are stored in `auto_globals.py`.
 
 ## System-specific Information
+
 ### State Machine
 Our state machine handles deciding the rover's next actions based on the data from our sensors. The state updates at a rate of 2Hz.
+
+#### Structure
+![autonomous_flowchart](https://github.com/m2i/MAVRIC-Electrical/blob/master/Control%20Systems/autonomous_flowchart.png)
+
 
 #### Idle State
 When autonomous navigation is disabled, when we have no next waypoint, or invalid data from the IMU or GPS is received, the rover will stay in the Idle State. This state doesn't do anything except wait for these conditions to be true to begin autonomous navigation.
