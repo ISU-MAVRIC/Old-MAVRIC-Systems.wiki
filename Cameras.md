@@ -1,8 +1,6 @@
 # Overview
 MAVRIC rovers use a variety of cameras to ensure operators will always be able to see the state of the rover. Each rover has a primary camera mounted on a tall mast, and several fixed hazard cameras that can be used to supplement the main mast camera. The main camera can be moved (pan-tilt-zoom) to look at objects of interest, and generally provides the best picture of the rover's state.
 
-## Phoenix Mast Camera
-
 ## Scarab Mast Camera
 ### Camera Use
 The [Scarab main mast camera](https://www.amazon.com/Hikvision-Network-Repositionable-DS-2DE3304W-2-8-12mm/dp/B06X93CD2R) is a PTZ dome camera that hangs underneath the mast crossbeam. It has both hardware and software zoom, and has IR lights and an optical filter for operating in night vision mode. The camera streams video using the Real-Time Streaming Protocol (RTSP), and can be accessed from the browser, using the iSpy program on Windows, or using VNC Media player on Windows (may not be reliable).
