@@ -1,13 +1,3 @@
-# Table of Contents
- * [Overview](#overview)
-   * [Structure](#structure)
-   * [Data Formats and Assumptions](#data-formats-and-assumptions)
-
- * [System-specific Information](#system-specific-information)
-   * [State Machine](#state-machine)
-   * [GPS & IMU](#gps-navigation)
-   * [Computer Vision](#computer-vision)
-
 # Overview
 ## Structure
 ![autonomous_flowchart](https://github.com/m2i/MAVRIC-Electrical/blob/master/Control%20Systems/autonomous_flowchart.png)
