@@ -31,7 +31,7 @@ This state is entered when autonomous is enabled, we have the next waypoint to n
 ### SteerTowardsWaypoint State
 This state is entered when autonomous is enabled, we have the next waypoint to navigate to, and our `angular_error` is greater than our `angular_error_threshold`. In this case, we will attempt to point steer the rover to face the desired waypoint and then enter into the DriveTowardsWaypoint state. 
 
-###ReachedWaypoint State
+### ReachedWaypoint State
 This state is entered when autonomous is enabled and our `linear_error` is less than our `linear_error_threshold`. The rover then indicates that it has reached the waypoint through the onboard LEDs. This waypoint is then removed from the list of next waypoints. The next state can either be Idle State, DriveTowardsWaypoint State, or SteerTowardsWaypoint state depending on if autonomous is still enabled and if we have a next waypoint. 
 
 
