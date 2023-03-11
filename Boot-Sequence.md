@@ -40,3 +40,5 @@ Finally, roslaunch will also restart nodes that crash. This is important for thi
 # Scarab
 ## How To
 The service to automatically start launch files is currently disabled on Scarab for testing. In order to start a launch file, you need to connect to the rover through SSH or physically to the Jetson in order to run `roslaunch mavric <launch file>`. Keep in mind if a launch file isn't working like you expect make sure you are on the correct git branch and have pulled the most recent code base. 
+
+Automatic start of launch files can be reenabled, refer to the explanation part of Phoenix's Boot Sequence Documentation.
