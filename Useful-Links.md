@@ -1,18 +1,18 @@
 # About
 This page is a centralized place to save useful links that pertain to the MAVRIC systems. Include links for code documentation, manuals, wikis, tutorials, and images that are for systems or code that MAVRIC uses. These links should also be put on there respective pages, but are here for a quick lookup and if a page does not exist yet. The links should also be descriptive, and should be placed in the correct category.
 
-## Components
+# Components
 
-### Talon SRX
+## Talon SRX
 [User’s Guide](https://docs.google.com/viewerng/viewer?url=https://link.vex.com/vexpro/pdf/217-8080-Talon-SRX-Users-Guide)
 
 [Product Page](https://store.ctr-electronics.com/talon-srx/)
 
 [CANable Product and Getting Started Page](https://canable.io/)
 
-## Sensors
+# Sensors
 
-### Ultimate GPS
+## Ultimate GPS
 [Adafruit Tutorial](https://learn.adafruit.com/adafruit-ultimate-gps)
 
 [Circuit Python Library](https://github.com/adafruit/Adafruit_CircuitPython_GPS)
@@ -23,20 +23,20 @@ This page is a centralized place to save useful links that pertain to the MAVRIC
 
 [Adapter Product Page](https://www.adafruit.com/product/851)
 
-### BNO055 IMU
+## BNO055 IMU
 [Adafruit Tutorial](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview)
 
 [Circuit Python Library](https://github.com/adafruit/Adafruit_CircuitPython_BNO055)
 
 [Product Page](https://www.adafruit.com/product/4646)
 
-## ROS
+# ROS
 
 
-## Rover
+# Rover
 
 
-## Python
+# Python
 
 
-## Other
+# Other
