@@ -43,3 +43,13 @@ The above stream addresses should be sufficient to view the camera from iSpy, bu
 
 
 Should it be necessary to configure the camera, you can log in to the camera at **192.168.1.64** using username "**admin**" and password "**mavric-camera**". This information is also written on the camera box.
+
+## Intel RealSense Depth Camera
+ - Has 3 cameras (2 IR) and can do depth perception from 0.2 to 10m.
+ - Has pre-made ROS library.
+
+### Links
+ - https://github.com/intel-ros/realsense/releases
+ - https://github.com/IntelRealSense/librealsense/releases/tag/v2.17.0
+ - https://github.com/intel-ros/realsense
+ - RPi INSTALL: https://github.com/IntelRealSense/librealsense/blob/development/doc/installation.md
