@@ -3,7 +3,7 @@ MAVRIC rovers use a variety of cameras to ensure operators will always be able t
 
 ## Scarab Mast Camera
 ### Camera Use
-The [Scarab main mast camera](https://www.amazon.com/Hikvision-Network-Repositionable-DS-2DE3304W-2-8-12mm/dp/B06X93CD2R) is a PTZ dome camera that hangs underneath the mast crossbeam. It has both hardware and software zoom, and has IR lights and an optical filter for operating in night vision mode. The camera streams video using the Real-Time Streaming Protocol (RTSP), and can be accessed from the browser, using the iSpy program on Windows, or using VNC Media player on Windows (may not be reliable).
+The [Scarab main mast camera](https://www.amazon.com/Hikvision-Network-Repositionable-DS-2DE3304W-2-8-12mm/dp/B06X93CD2R) is a PTZ dome camera that hangs underneath the mast crossbeam. It has both hardware and software zoom, and has IR lights and an optical filter for operating in night vision mode. The camera streams video using the Real-Time Streaming Protocol (RTSP), and can be accessed from the browser, using the iSpy program on Windows, or using VNC Media player on Windows (may not be reliable). This camera is also used for the arUco tag detection portion of the autonomous system.
 
 The RTSP raw stream source can be accessed using either of two addresses:
 
