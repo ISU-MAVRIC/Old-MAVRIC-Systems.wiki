@@ -1,3 +1,5 @@
+#Phoenix
+
 # Scarab
 
 ## Overview
@@ -37,4 +39,3 @@ The values `linear_error` and `angular_error` are used by the autonomous state m
 The URC challenge guidelines describe a computer vision portion of the autonomous. We use OpenCV2's built in arUco tag detection software to find arUco tags in our main dome camera's vision. We then calculate the heading towards this tag by mapping its position in the camera's FOV to degrees. Detected tags are stored in a list in `auto_globals.py`
 
 ## LED Indicator
-
