@@ -2,7 +2,7 @@
 ## Overview
 MAVRIC uses the Ubiquiti Rocket M5 radio and supported antennas for our rovers. A Rocket M5 5GHz radio is used at the base station and on each rover to establish a 5GHz wireless LAN link. The base station uses a 16-20dBi sector antenna which is pointed at the rover, while the rovers use a 13dBi omni antenna to facilitate communication no matter what direction the rover is facing.
 
-Rocket M5 radios establish a wireless LAN network, essentially acting like wireless Ethernet cables that let devices on the same network talk to each other. They allow a base station laptop to SSH into rover computers, view webcam streams... anything that can be done on a normal WiFi network.
+Rocket M5 radios establish a wireless LAN network, essentially acting like wireless Ethernet cables that let devices on the same network talk to each other. They allow a base station laptop to SSH into rover computers, view webcam streams... anything that can be done over TCP on a normal WiFi network. 
 
 All MAVRIC radios and computers operate in the **192.168.1.x** address range. If your device does not have an IP address starting with 192.168.1, your device will not be able to talk to MAVRIC devices. You can force your device into this address space by setting a static IP address for the Ethernet adapter on your computer (for example, Brady's laptop Ethernet is configured with the static IP address 192.168.1.5) so that, whenever your computer is connected to a network over Ethernet, it will always have the same IP address. Of course, setting a static IP address may cause conflicts if you connect to a different router through your Ethernet port and want to access the Internet--consider using a dedicated computer when accessing MAVRIC devices.
 
