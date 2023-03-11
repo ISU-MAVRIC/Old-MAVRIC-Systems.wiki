@@ -3,7 +3,7 @@ In the process of developing MAVRIC, previous students have picked up bits of kn
 
 
 
-## Jetson tips
+# Jetson tips
 Network interfaces such as `can0`, `eth0`, are listed at `/sys/class/net` instead of `/dev`.
 
 You can use `udevadm info /path/to/dev/or/interface` to list `udev` properties of a device or interface. For example, the `KERNEL=can0` attribute is used to remap the native can0 interface to can1.
