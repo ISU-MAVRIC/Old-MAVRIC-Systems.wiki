@@ -38,8 +38,9 @@ The values `linear_error` and `angular_error` are used by the autonomous state m
 
 ## Calibration and Calibration Matrices 
 
-The BNO055 has a built-in function in the header data for getting both the calibration offsets and the calibration status of the sensor. Calling either getSensorOffsets or isFullyCalibrated' will give you the data previously referred to. More information is on [Adafruit_BNO055.h   ](https://github.com/adafruit/Adafruit_BNO055/blob/master/Adafruit_BNO055.h) for the functions available to the BNO055 in Arduino IDE. Other steps to calibrate: ![]("C:\Users\aquar\Downloads\Screenshot (177).png")
-Using calibration matrices with the context that x,y,z matrix is the final calibrated matrix. More information on the specific matrices at [VectorNav](https://www.vectornav.com/resources/inertial-navigation-primer/specifications--and--error-budgets/specs-imucal) . Calibration can also be done by comparing the data of the separated accelerometer to the data outputted from the accelerometer on the rover at the time.  
+The BNO055 has a built-in function in the header data for getting both the calibration offsets and the calibration status of the sensor. Calling either getSensorOffsets or isFullyCalibrated' will give you the data previously referred to. More information is on [Adafruit_BNO055.h   ](https://github.com/adafruit/Adafruit_BNO055/blob/master/Adafruit_BNO055.h) for the functions available to the BNO055 in Arduino IDE. Other steps to calibrate: 
+
+Using calibration matrices with the context that x,y,z matrix is the final calibrated matrix. More information on the specific matrices at [VectorNav](https://www.vectornav.com/resources/inertial-navigation-primer/specifications--and--error-budgets/specs-imucal). Calibration can also be done by comparing the data of the separated accelerometer to the data outputted from the accelerometer on the rover at the time.  
  
 
 ## Computer Vision
