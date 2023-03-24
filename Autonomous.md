@@ -34,7 +34,13 @@ The rover receives GPS position data from a Adafruit BNO055 GPS board via the **
 
 We also calculate the desired heading from the inverse geodesic. Since our GPS heading is only accurate when we are moving across large distances, we also have an IMU for accurately measuring our current heading. Then, with our current heading and our desired heading, we calculate our `angular error`.  
 
-The values `linear_error` and `angular_error` are used by the autonomous state machine to determine which state we should enter next. 
+The values `linear_error` and `angular_error` are used by the autonomous state machine to determine which state we should enter next.  
+
+## Calibration and Calibration Matrices 
+
+The BNO055 has a built-in function in the header data for getting both the calibration offsets and the calibration status of the sensor. Calling either getSensorOffsets or isFullyCalibrated' will give you the data previously referred to. More information is on [Adafruit_BNO055.h   ](https://github.com/adafruit/Adafruit_BNO055/blob/master/Adafruit_BNO055.h) for the functions available to the BNO055 in Arduino IDE. Other steps to calibrate: ![]("C:\Users\aquar\Downloads\Screenshot (177).png")
+Using calibration matrices with the context that x,y,z matrix is the final calibrated matrix. More information on the specific matrices at [VectorNav](https://www.vectornav.com/resources/inertial-navigation-primer/specifications--and--error-budgets/specs-imucal) . Calibration can also be done by comparing the data of the separated accelerometer to the data outputted from the accelerometer on the rover at the time.  
+ 
 
 ## Computer Vision
 The URC challenge guidelines describe a computer vision portion of the autonomous. We use OpenCV2's built in arUco tag detection software to find arUco tags in our main dome camera's vision. We then calculate the heading towards this tag by mapping its position in the camera's FOV to degrees. Detected tags are stored in a list in `auto_globals.py`
