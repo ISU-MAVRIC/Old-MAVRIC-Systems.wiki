@@ -20,5 +20,5 @@ Note that Kp, Ki, and Kd are just regular numbers. Integrating and taking the de
 
 # CANable
 ## init.d Initialization Script
-The initialization script is stored in `/etc/init.d`, under the name can_up.sh. This file is used to set the baudrate and turn the interface on during startup. By default, the baudrate values is: `1000000'
-When you update this file, make sure to run the command: `sudo update-rc.d can_up.sh defaults
+The initialization script is stored in `/etc/init.d`, under the name can_up.sh. This file is used to set the baudrate and turn the interface on during startup. By default, the baudrate values is: `1000000`
+When you update this file, make sure to run the command: `sudo update-rc.d can_up.sh defaults`
