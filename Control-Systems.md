@@ -17,8 +17,3 @@ This part of the controller works by multiplying the derivative of the Error by 
 
 ## Results
 Note that Kp, Ki, and Kd are just regular numbers. Integrating and taking the derivative of the Error may sound complicated but really they are just basic math. The integral is just summing the Error over time and the derivative is just the rate of change of the error. By changing these three numbers you can drastically change how your system responds. Also you don't always want or need all three components. PI controllers (Kd=0) are the most commonly used.
-
-# CANable
-## init.d Initialization Script
-The initialization script is stored in `/etc/init.d`, under the name can_up.sh. This file is used to set the baudrate and turn the interface on during startup. By default, the baudrate values is: `1000000`
-When you update this file, make sure to run the command: `sudo update-rc.d can_up.sh defaults`
