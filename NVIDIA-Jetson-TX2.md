@@ -39,6 +39,11 @@ As mentioned above, the Jetson kernel assigns the can0 and can1 interface names 
 ### Add CANable on can0
 Finally, a udev rule is used to map a CANable USB-to-CAN to the can0 interface. This mapping is made based on the USB serial number of the CANable, which means that any other CANable device will not enumerate as can0! If a new CANable is used, this `udev` rule will need to be modified to list the serial number of the new CANAble device.
 
+### CANable baudrate setup and "ip up"
+To start the canable, we need to initialize it's baudrate and start it up. This is done with the following commands:
+`sudo ip link set can0 type can bitrate 1000000
+sudo ip link set up can0`
+
 # Jetson tips
 Network interfaces such as `can0`, `eth0`, are listed at `/sys/class/net` instead of `/dev`.
 
