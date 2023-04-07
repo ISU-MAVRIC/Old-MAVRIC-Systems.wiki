@@ -41,8 +41,11 @@ Finally, a udev rule is used to map a CANable USB-to-CAN to the can0 interface. 
 
 ### CANable baudrate setup and "ip up"
 To start the canable, we need to initialize it's baudrate and start it up. This is done with the following commands:
-`sudo ip link set can0 type can bitrate 1000000
-sudo ip link set up can0`
+
+```sudo ip link set can0 type can bitrate 1000000
+sudo ip link set up can0```
+
+These commands are stored in a folder in the mavric home directory under the folder `startupScripts`. This folder contains the file `can_up.sh`. This file contains the two commands and is started by a custom systemd service stored in `/etc/systemd/system/can_up.service`. 
 
 # Jetson tips
 Network interfaces such as `can0`, `eth0`, are listed at `/sys/class/net` instead of `/dev`.
