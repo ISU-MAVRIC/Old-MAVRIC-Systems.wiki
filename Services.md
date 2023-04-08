@@ -7,3 +7,8 @@ These commands are used to start, stop, restart, enable on start up, and check t
 `sudo journalctl -u <service>` - Checks the logs of a service. Useful for checking for error messages. \
 # Phoenix
 # Scarab
+## mavric-launch
+This service starts roscore and launches the launch file specified in /opt/mavric/launchfile. 
+
+## mavric-can
+This service configures the baudrate and permissions for the Cannable device.
