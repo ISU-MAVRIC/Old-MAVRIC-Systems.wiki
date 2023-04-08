@@ -39,8 +39,8 @@ Finally, roslaunch will also restart nodes that crash. This is important for thi
 
 # Scarab
 ## How To
-###MAVRIC-Start
+### MAVRIC-Start
 After connecting to the rover via ssh or physically, run the command `MAVRIC-Start` and follow the instructions for picking a GitHub branch and launch file. This new branch and launch file will be what the rover automatically starts on power up until this command is run again. 
 
-###Manual Start
+### Manual Start
 In order to manually run a launch file, first stop the systemd service `mavric-launch` and run `roslaunch mavric <launch file>`. Keep in mind if a launch file isn't working like you expect make sure you are on the correct git branch and have pulled the most recent code base. 
