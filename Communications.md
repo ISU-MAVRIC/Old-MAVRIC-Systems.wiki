@@ -41,7 +41,13 @@ When configuring a static IP for a computer, make sure that you have first check
 
 Open `System Preferences -> Network` and select your ethernet adapter on the left interfaces list.
 
-
+Configure the interface with the following settings:
+`
+Configure IPv4: Manually
+IP Address: 192.168.1.x
+Subnet Mask: 255.255.255.0
+Router: 192.168.1.1
+`
 
 ### Static IP Setup - Windows 10
 
