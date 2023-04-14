@@ -48,6 +48,7 @@ Configure the interface with the following settings:
 `Subnet Mask: 255.255.255.0` \
 `Router: 192.168.1.1` 
 
+You may need to either restart your computer or disable and enable your network adapter for the changes to take effect.
 
 ### Static IP Setup - Windows 10
 
