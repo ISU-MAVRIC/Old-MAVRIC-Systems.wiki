@@ -46,7 +46,7 @@ Configure the interface with the following settings:
 `Configure IPv4: Manually` \
 `IP Address: 192.168.1.x` \
 `Subnet Mask: 255.255.255.0` \
-`Router: 192.168.1.1` \
+`Router: 192.168.1.1` 
 
 
 ### Static IP Setup - Windows 10
