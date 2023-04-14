@@ -71,8 +71,6 @@ Configure the interface with the following settings:
 
 You may need to either restart your computer or disable and enable your network adapter for the changes to take effect.
 
-When configuring a static IP for a computer, make sure that you have first checked to see if the IP is free and update the "Networking Configuration" spreadsheet in CyBox. 
-
 ## Power Requirements
 The Rocket M5 radio receives power via the Ethernet port, using pins 4 and 5 for V+ and pins 7 and 8 for GND. The radio receives passive power over Ethernet (PoE), so [power can be supplied directly at 10.5V-25V](http://dl.ubnt.com/wiki/UBNT-AOS_prod-specs-gen_5.pdf) with no additional circuitry. A fully charged 6S LiPo battery outputs 25.2V, so any slightly-less-than-fully-charged MAVRIC battery is capable of powering the Rocket M5. For safety, a voltage regulator can be used to ensure the radio will never be overvolted. To avoid unexpected behavior, the voltage should be set to something  just below the batteries minimum voltage.
 
