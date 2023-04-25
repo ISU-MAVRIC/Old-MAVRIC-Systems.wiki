@@ -31,7 +31,10 @@ This page is a centralized place to save useful links that pertain to the MAVRIC
 [Product Page](https://www.adafruit.com/product/4646)
 
 # ROS
+[ROS Melodic Morenia Documentation](http://wiki.ros.org/melodic)
 
+[ROS 2 Rolling Ridley Documentation](https://docs.ros.org/en/rolling/)
+*For a future version of ROS once the jetson is finally sunset.*
 
 # Rover
 
