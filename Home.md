@@ -18,9 +18,8 @@ The control system of Phoenix is designed as modules, so that they can be later 
 
 ## Scarab
 
-### Electrical Diagram - OLD 
-(Remove this OLD tag when updated)
-![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/WiringDiagram.png)
+### Electrical Diagram
+![Electrical Architecture Diagram](https://raw.githubusercontent.com/ISU-MAVRIC/MAVRIC-Systems/master/Electrical/MasterDiagram.drawio.png)
 
 ### Control Structure
 The control system of Scarab has been consolidated onto a single nVidia Jetson TX2 board. The control systems on Phoenix have not suffered from reliability issues, so the system has been simplified on Scarab. This also allows the use of a more advanced main computer - the Jetson has an AI-capable GPU designed for machine vision and machine learning applications as well as a more powerful CPU.
