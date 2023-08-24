@@ -8,13 +8,6 @@ The electrical architecture defines the power distribution, connectors, and modu
 
 Below are details about the rover-specific architecture and electrical structures.
 
-## Phoenix
-
-### Electrical Diagram
-![Electrical Architecture Diagram](https://raw.githubusercontent.com/m2i/MAVRIC-Electrical/master/Electrical/ElectricalArchitecture.png)
-
-### Control Structure
-The control system of Phoenix is designed as modules, so that they can be later upgraded individually. The Master board handles communications with the base station, and is a central point for rover-general operations. The Arm board is responsible for all arm control; it receives data from the Master board and manipulates the actuator control signals to affect the command. The Drive board is responsible for wheel control, including any wheel pivoting, turn restrictions, or traction control. 
 
 ## Scarab
 
@@ -37,7 +30,7 @@ The architecture is broken up by the boards from the [electrical design section]
 Ethernet and a network switch is used for networking onboard the rover, such as between all of the IP cameras on both rovers.
 Protocols such as UART, I2C, and CAN are used for communication with peripherals on breakout boards.
 UART is used to communicate and read NMEA strings from the GPS receiver.
-PWM is used to communicate with motor controllers on Phoenix, and CAN is used to communicate with motor controllers on Scarab. CAN requires fewer wires and offers more control features than PWM, so all future rovers will likely use CAN.
+CAN is used to communicate with motor controllers on Scarab. CAN requires fewer wires and offers more control features than PWM, so all future rovers will likely use CAN.
 
 ### External Communication
 Ubiquiti Rocket M radios are used for communication between rovers and the base station. Currently, we are using 5GHz Rocket M5 radios, but have considered using a lower-frequency radio to increase range and non-line of sight performance common at competition.
